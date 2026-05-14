@@ -1,0 +1,19 @@
+{
+  "name": "roshd-platform",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "front",
+    "back"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace back\" \"npm run dev --workspace front\"",
+    "dev:front": "npm run dev --workspace front",
+    "dev:back": "npm run dev --workspace back",
+    "build": "npm run build --workspace front",
+    "start": "npm run start --workspace back"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
